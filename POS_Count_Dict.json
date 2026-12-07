@@ -1,0 +1,74 @@
+[
+    {
+        "label": "NN",
+        "Occurrence": 53297
+    },
+    {
+        "label": "IN",
+        "Occurrence": 36210
+    },
+    {
+        "label": "DT",
+        "Occurrence": 27716
+    },
+    {
+        "label": "PRP",
+        "Occurrence": 21969
+    },
+    {
+        "label": "CC",
+        "Occurrence": 17918
+    },
+    {
+        "label": "VBD",
+        "Occurrence": 16011
+    },
+    {
+        "label": "NNS",
+        "Occurrence": 13656
+    },
+    {
+        "label": "VB",
+        "Occurrence": 11679
+    },
+    {
+        "label": "RB",
+        "Occurrence": 10060
+    },
+    {
+        "label": "PRP$",
+        "Occurrence": 8340
+    },
+    {
+        "label": "MD",
+        "Occurrence": 7285
+    },
+    {
+        "label": "TO",
+        "Occurrence": 6499
+    },
+    {
+        "label": "VBN",
+        "Occurrence": 5898
+    },
+    {
+        "label": "JJ",
+        "Occurrence": 5577
+    },
+    {
+        "label": "WDT",
+        "Occurrence": 4590
+    },
+    {
+        "label": "VBZ",
+        "Occurrence": 4561
+    },
+    {
+        "label": "VBP",
+        "Occurrence": 4549
+    },
+    {
+        "label": "NNP",
+        "Occurrence": 4068
+    }
+]

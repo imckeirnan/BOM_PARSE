@@ -1,0 +1,26 @@
+[
+    {
+        "label": "tri_gram",
+        "Frequency ": 0.7488701164765833
+    },
+    {
+        "label": "quad_gram",
+        "Frequency ": 0.2161529117619823
+    },
+    {
+        "label": "quin_gram",
+        "Frequency ": 0.06949952238978782
+    },
+    {
+        "label": "sex_gram",
+        "Frequency ": 0.02547673742769367
+    },
+    {
+        "label": "sept_gram",
+        "Frequency ": 0.010223124099758124
+    },
+    {
+        "label": "oct_gram",
+        "Frequency ": 0.004740379949316127
+    }
+]

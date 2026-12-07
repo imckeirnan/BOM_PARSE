@@ -1,7 +1,22 @@
-{
-    "NP": 73788,
-    "VP": 39577,
-    "PP": 38277,
-    "ADVP": 7726,
-    "ADJP": 3906
-}
+[
+    {
+        "label": "NP",
+        "Occurrence": 73788
+    },
+    {
+        "label": "VP",
+        "Occurrence": 39577
+    },
+    {
+        "label": "PP",
+        "Occurrence": 38277
+    },
+    {
+        "label": "ADVP",
+        "Occurrence": 7726
+    },
+    {
+        "label": "ADJP",
+        "Occurrence": 3906
+    }
+]

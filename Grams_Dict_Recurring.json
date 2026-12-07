@@ -1,0 +1,26 @@
+[
+    {
+        "label": "tri_gram",
+        "Occurrence ": 32935
+    },
+    {
+        "label": "quad_gram",
+        "Occurrence ": 27026
+    },
+    {
+        "label": "quin_gram",
+        "Occurrence ": 19144
+    },
+    {
+        "label": "sex_gram",
+        "Occurrence ": 14482
+    },
+    {
+        "label": "sept_gram",
+        "Occurrence ": 12141
+    },
+    {
+        "label": "oct_gram",
+        "Occurrence ": 10946
+    }
+]
